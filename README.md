@@ -22,11 +22,14 @@ Below is the breakdown of each layer's definition, objective, object type, load 
 
 ![Data Architecture Scope](docs/architecture_scope.png)
 
-| Layer | Definition | Objective | Object Type | Load Method | Data Transformation | Data Modeling | Target Audience |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Bronze** | Raw, unprocessed data as-is from sources | Traceability & debugging | Tables | Full Load (`TRUNCATE & INSERT`) | None (as-is) | None (as-is) | Data Engineers |
-| **Silver** | Clean & standardized data | Intermediate layer to prepare data for analysts | Tables | Full Load (`TRUNCATE & INSERT`) | Data cleaning, standardization, normalization, derived columns, enrichment | None (as-is) | Data Engineers, Data Analysts |
-| **Gold** | Business-ready data | Provide data for reporting & analytics | Views | None (virtual) | Data integration, aggregation, business logic & rules | Star Schema, Aggregated Objects, Flat Tables | Data Analysts, Business Users |
+---
+
+## 📋 Project Requirements
+- **Database Engine:** Microsoft SQL Server (running locally via Docker)
+- **SQL Client:** DBeaver (with SSMS-style result grid preferences)
+- **Source Data:** Raw CSV datasets (`CRM` & `ERP` under `datasets/`)
+- **Documentation & Diagrams:** draw.io, Markdown
+- **Version Control:** Git & GitHub
 
 ---
 
@@ -49,14 +52,20 @@ sql-data-warehouse-medallion/
 ---
 
 ## 🛠️ Tech Stack
-* **Database:** Microsoft SQL Server (Docker)
-* **Client:** DBeaver
-* **Design & Documentation:** draw.io, Markdown
-* **Version Control:** Git & GitHub
+- **Database:** Microsoft SQL Server (Docker)
+- **Client:** DBeaver
+- **Design & Documentation:** draw.io, Markdown
+- **Version Control:** Git & GitHub
 
 ---
 
 ## 🎯 Career Transition Roadmap
-After completing this foundational Data Warehouse project, the next step is a guided SQL analytics / exploratory data analysis (EDA) project from the course track , followed by **independent portfolio projects** using real-world public datasets (e.g., government open data), Python, and PySpark to tackle larger-scale data quality and pipeline engineering problems.
+After completing this foundational Data Warehouse project, the next step is a guided SQL analytics / exploratory data analysis (EDA) project from the course track, followed by enrolling in the upcoming **Data Talk** course starting **January 16** (after wrapping up core SQL and Python prep). From there, I plan to build **independent portfolio projects** using real-world public datasets (e.g., government open data), Python, and PySpark to tackle larger-scale data quality and pipeline engineering problems.
+
+---
+
+## 👤 About Me
+I'm **Ahmed Hashim**, transitioning into Data Engineering with hands-on SQL warehousing practice, data modeling, and ETL fundamentals. This repository documents my foundational Medallion Architecture build as I prepare for the **January 16** Data Talk cohort and larger-scale pipelines with Python and PySpark.
+
 
 
